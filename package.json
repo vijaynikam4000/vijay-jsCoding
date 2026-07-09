@@ -1,0 +1,13 @@
+{
+  "name": "june_playwright2026",
+  "version": "1.0.0",
+  "description": "\"This is java script project\"",
+  "keywords": [],
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}

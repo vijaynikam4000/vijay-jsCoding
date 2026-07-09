@@ -1,0 +1,8 @@
+
+
+let b ="Hello All";
+
+//toUpperCase and toLowerCase
+
+console.log(b.toUpperCase(b));
+console.log(b.toLowerCase(b));
